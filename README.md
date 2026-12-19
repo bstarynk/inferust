@@ -1,5 +1,6 @@
 # inferust
-inference engine in Rust
+[inference engine](https://en.wikipedia.org/wiki/Inference_engine) 
+in [Rust](https://rust-lang.org)
 
 On Linux build it with `cargo build`
 
