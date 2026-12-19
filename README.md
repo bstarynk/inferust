@@ -24,7 +24,7 @@ email: `basile@starynkevitch.net`
 ### related projects
 My mail open source project is [RefPerSys](http://refpersys.org/) - a
 free software inference engine project (see
-[github.com/RefPerSys](https://github.com/RefPerSys) - it means *reflective persistent system* ...
+[github.com/RefPerSys](https://github.com/RefPerSys) - it means *reflective persistent system* ...)
 
 I have also other open source or free software projects (mostly for
 students) on [github.com/bstarynk](https://github.com/bstarynk)
