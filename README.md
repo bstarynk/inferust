@@ -20,3 +20,15 @@ Basile STARYNKEVITCH<br/>
 France
 
 email: `basile@starynkevitch.net`
+
+### related projects
+My mail open source project is [RefPerSys](http://refpersys.org/) - a
+free software inference engine project (see
+[github.com/RefPerSys](https://github.com/RefPerSys
+
+I have also other open source or free software projects (mostly for
+students) on [github.com/bstarynk](https://github.com/bstarynk)
+
+### nota bene
+I am French and can read emails in English or Russian and answer to
+them in French or in English.
